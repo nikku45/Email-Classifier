@@ -87,6 +87,7 @@ Create a `.env.local` file in the project root and add the following:
 GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=your_google_client_secret
 
+
 # NextAuth secret key (generate with: openssl rand -base64 32)
 NEXTAUTH_SECRET=your_nextauth_secret
 
@@ -95,7 +96,8 @@ NEXTAUTH_URL=http://localhost:3000
 
 # Gemini or OpenAI API Key (depending on model you use)
 AI_API_KEY=your_gemini_or_openai_key
-⚠️ Make sure the Gmail API and Google OAuth 2.0 are enabled in your Google Cloud Console for your credentials to work.
+⚠️  Make sure to replace the comments from the functions where i am using openai model to classify the emails(utils/emailclassifier.js) if you want to use openai api key instead of gemini api key.
+``` 
 
 🧩 Installation & Setup
 1️⃣ Clone the Repository
